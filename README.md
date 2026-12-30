@@ -1,5 +1,6 @@
 # Stock audit guide
 
-How to use the Stock audit app, for Accounts and stock takers (1 min 40 s, sample data).
+How to use the Stock audit app (sample data).
 
-Watch: https://vivindeena.github.io/stock-audit-guide/
+- Stock takers: https://vivindeena.github.io/stock-audit-guide/stock-taker/
+- Accounts: https://vivindeena.github.io/stock-audit-guide/accounts/
